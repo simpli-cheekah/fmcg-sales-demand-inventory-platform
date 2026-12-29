@@ -5,8 +5,8 @@ An end-to-end data engineering, SQL analytics, REST API, and Business Intelligen
 ---
 
 ## Business Problem
-Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions face constant operational tension between stockouts (lost sales during sudden demand spikes) and overstocking (working capital tied up in slow-moving inventory). Management needed a unified intelligence system to answer:
-* Which commercial regions and channels (Distributors vs. Retail) generate the highest revenue and gross profit?
+Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions face constant operational tension between **stockouts** (lost sales during sudden demand spikes) and **overstocking** (working capital tied up in slow-moving inventory). Management needed a unified intelligence system to answer:
+* Which commercial regions and channels (**Distributors vs. Retail**) generate the highest revenue and gross profit?
 * Which SKUs are approaching stockout based on real-time 30-day sales velocity and supplier lead times?
 * Which products are experiencing unusual 14-day demand surges compared to their 60-day baseline?
 * How much inventory should be replenished per warehouse to prevent stockouts?
@@ -16,25 +16,27 @@ Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions fa
 ## Platform Previews
 
 ### 1. Commercial & Revenue Overview (Power BI)
-![Overview Dashboard](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/Overview_dashboard.png)
+![Overview Dashboard](assets/overview_dashboard.png)
 
 ### 2. Inventory Risk & Demand Control Tower (Power BI)
-![Inventory Monitor](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/inventory_dashboard.png)
+![Inventory Monitor](assets/inventory_monitor.png)
 
 ### 3. Live REST API Documentation (FastAPI Swagger UI)
-![FastAPI Docs](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/fastapi_docs 1.png)
+![FastAPI Docs](assets/fastapi_docs.png)
 
 ---
 
 ## System Architecture & Tech Stack
 
 ```text
-Raw CSV Logs ──▶ Python & Pandas ETL ──▶ SQLite Star Schema ──▶ SQL Business Views
-                                                                        │
-                                               ┌──────────────────────────────┴───────────────────────────┐
-                                               ▼                                                  ▼
+Raw CSV Logs ──> Python & Pandas ETL ──> SQLite Star Schema ──> SQL Business Views
+                                                                       │
+                                              ┌────────────────────────┴────────────────────────┐
+                                              ▼                                                 ▼
                                        FastAPI REST API                                 Power BI Dashboard
                                 (Automated Alerts & Downstream Apps)              (Executive & Supply Chain BI)
+```
+
 * **Data Ingestion (`scripts/generate_raw_data.py`):** Simulates 90 days of multi-region FMCG transactions across 5 Nigerian commercial hubs (**Lagos, South-West, South-East, North-Central, North-West**) with realistic data quality anomalies.
 * **ETL Pipeline (`scripts/etl_pipeline.py`):** Cleans raw transaction logs using **Python & Pandas** (deduplication, null/negative value filtering, Naira revenue and gross profit computation) and loads a structured Star Schema into **SQLite** (`data/fmcg_platform.db`).
 * **SQL Analytics Engine (`scripts/build_views.py`):** Encapsulates core supply chain logic into reusable SQL views:
@@ -47,12 +49,13 @@ Raw CSV Logs ──▶ Python & Pandas ETL ──▶ SQLite Star Schema ──�
 
 ## Key Insights & Business Impact
 * **Regional Revenue Concentration:** Lagos and South-East distributor hubs drive over **45%** of total revenue volume.
-* **Proactive Stockout Prevention:** Identified a +78% 14-day demand surge on *ChocoMalt 400g* and *MamaChoice Seasoning Cubes*, triggering immediate critical replenishment alerts before stock depletion.
+* **Proactive Stockout Prevention:** Identified a **+78% 14-day demand surge** on *ChocoMalt 400g* and *MamaChoice Seasoning Cubes*, triggering immediate critical replenishment alerts before stock depletion.
 * **Working Capital Optimization:** Flagged overstocked infant cereal SKUs (`>45 days` of inventory cover) to pause unnecessary reorders.
 
 ---
 
 ## Project Structure
+
 ```text
 fmcg-sales-demand-inventory-platform/
 ├── api/
