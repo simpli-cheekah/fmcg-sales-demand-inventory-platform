@@ -1,0 +1,11 @@
+product_id,product_name,category,recent_14d_daily_avg,baseline_60d_daily_avg,demand_change_pct,demand_signal
+PRD-001,ChocoMalt 400g,Beverages,477.4,258.1,85.0,DEMAND SURGE
+PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,499.5,277.8,79.8,DEMAND SURGE
+PRD-003,GoldCrest Instant Coffee 100g,Beverages,301.9,269.9,11.8,STABLE
+PRD-002,ChocoMalt Refill 800g,Beverages,287.3,261.2,10.0,STABLE
+PRD-009,BabyGrow Infant Cereal 400g,Cereals,292.1,266.3,9.7,STABLE
+PRD-007,JollofMix Spice Sachet,Culinary,294.1,273.8,7.4,STABLE
+PRD-008,NutriOats Family Pack 500g,Cereals,285.8,267.2,7.0,STABLE
+PRD-004,VitaMilk Full Cream 400g,Dairy,280.7,263.8,6.4,STABLE
+PRD-005,VitaMilk Sachet Pack (10x),Dairy,269.7,268.9,0.3,STABLE
+PRD-010,CrispBite Wafer Roll,Confectionery,274.8,275.7,-0.3,STABLE

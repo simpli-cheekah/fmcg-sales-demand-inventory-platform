@@ -1,0 +1,6 @@
+warehouse_id,region,city,channel
+WH-LAG,Lagos,Ikeja,Distributor
+WH-SW,South-West,Ibadan,Retail
+WH-SE,South-East,Onitsha,Distributor
+WH-NC,North-Central,Abuja,Retail
+WH-NW,North-West,Kano,Distributor

@@ -1,0 +1,51 @@
+snapshot_date,region,city,channel,product_id,product_name,category,lead_time_days,stock_on_hand,reorder_point,safety_stock,avg_daily_sales_30d,days_of_inventory_remaining,inventory_status,suggested_reorder_qty
+2026-12-28,Lagos,Ikeja,Distributor,PRD-001,ChocoMalt 400g,Beverages,5,85,360,135,88.2,1.0,CRITICAL - STOCKOUT IMMINENT,1726.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-002,ChocoMalt Refill 800g,Beverages,5,426,360,135,72.67,5.9,HEALTHY,0.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-003,GoldCrest Instant Coffee 100g,Beverages,7,464,450,135,75.1,6.2,HEALTHY,0.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-004,VitaMilk Full Cream 400g,Dairy,6,471,405,135,76.97,6.1,HEALTHY,0.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-005,VitaMilk Sachet Pack (10x),Dairy,4,224,315,135,70.5,3.2,REORDER NEEDED,1180.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,3,454,270,135,103.47,4.4,HEALTHY,0.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-007,JollofMix Spice Sachet,Culinary,3,263,270,135,77.5,3.4,REORDER NEEDED,1190.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-008,NutriOats Family Pack 500g,Cereals,6,312,405,135,74.07,4.2,REORDER NEEDED,1304.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-009,BabyGrow Infant Cereal 400g,Cereals,7,2500,450,135,77.63,32.2,HEALTHY,0.0
+2026-12-28,Lagos,Ikeja,Distributor,PRD-010,CrispBite Wafer Roll,Confectionery,4,341,315,135,66.1,5.2,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-001,ChocoMalt 400g,Beverages,5,427,240,90,57.53,7.4,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-002,ChocoMalt Refill 800g,Beverages,5,195,240,90,43.47,4.5,REORDER NEEDED,721.0
+2026-12-28,South-West,Ibadan,Retail,PRD-003,GoldCrest Instant Coffee 100g,Beverages,7,426,300,90,45.3,9.4,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-004,VitaMilk Full Cream 400g,Dairy,6,365,270,90,43.57,8.4,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-005,VitaMilk Sachet Pack (10x),Dairy,4,197,210,90,39.0,5.1,REORDER NEEDED,595.0
+2026-12-28,South-West,Ibadan,Retail,PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,3,176,180,90,63.73,2.8,REORDER NEEDED,997.0
+2026-12-28,South-West,Ibadan,Retail,PRD-007,JollofMix Spice Sachet,Culinary,3,288,180,90,44.33,6.5,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-008,NutriOats Family Pack 500g,Cereals,6,292,270,90,46.3,6.3,HEALTHY,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-009,BabyGrow Infant Cereal 400g,Cereals,7,2500,300,90,41.87,59.7,OVERSTOCKED,0.0
+2026-12-28,South-West,Ibadan,Retail,PRD-010,CrispBite Wafer Roll,Confectionery,4,348,210,90,45.4,7.7,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-001,ChocoMalt 400g,Beverages,5,286,360,135,97.03,2.9,REORDER NEEDED,1693.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-002,ChocoMalt Refill 800g,Beverages,5,425,360,135,66.43,6.4,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-003,GoldCrest Instant Coffee 100g,Beverages,7,411,450,135,70.63,5.8,REORDER NEEDED,1207.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-004,VitaMilk Full Cream 400g,Dairy,6,624,405,135,65.83,9.5,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-005,VitaMilk Sachet Pack (10x),Dairy,4,463,315,135,76.03,6.1,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,3,110,270,135,91.3,1.2,CRITICAL - STOCKOUT IMMINENT,1577.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-007,JollofMix Spice Sachet,Culinary,3,428,270,135,80.27,5.3,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-008,NutriOats Family Pack 500g,Cereals,6,590,405,135,67.0,8.8,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-009,BabyGrow Infant Cereal 400g,Cereals,7,2500,450,135,71.8,34.8,HEALTHY,0.0
+2026-12-28,South-East,Onitsha,Distributor,PRD-010,CrispBite Wafer Roll,Confectionery,4,389,315,135,63.57,6.1,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-001,ChocoMalt 400g,Beverages,5,339,240,90,61.47,5.5,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-002,ChocoMalt Refill 800g,Beverages,5,321,240,90,46.53,6.9,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-003,GoldCrest Instant Coffee 100g,Beverages,7,424,300,90,48.23,8.8,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-004,VitaMilk Full Cream 400g,Dairy,6,357,270,90,41.67,8.6,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-005,VitaMilk Sachet Pack (10x),Dairy,4,188,210,90,42.03,4.5,REORDER NEEDED,659.0
+2026-12-28,North-Central,Abuja,Retail,PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,3,151,180,90,62.53,2.4,REORDER NEEDED,1002.0
+2026-12-28,North-Central,Abuja,Retail,PRD-007,JollofMix Spice Sachet,Culinary,3,241,180,90,42.13,5.7,HEALTHY,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-008,NutriOats Family Pack 500g,Cereals,6,210,270,90,45.23,4.6,REORDER NEEDED,785.0
+2026-12-28,North-Central,Abuja,Retail,PRD-009,BabyGrow Infant Cereal 400g,Cereals,7,2500,300,90,43.2,57.9,OVERSTOCKED,0.0
+2026-12-28,North-Central,Abuja,Retail,PRD-010,CrispBite Wafer Roll,Confectionery,4,273,210,90,47.03,5.8,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-001,ChocoMalt 400g,Beverages,5,280,240,90,57.77,4.8,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-002,ChocoMalt Refill 800g,Beverages,5,169,240,90,45.67,3.7,REORDER NEEDED,789.0
+2026-12-28,North-West,Kano,Distributor,PRD-003,GoldCrest Instant Coffee 100g,Beverages,7,537,300,90,48.83,11.0,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-004,VitaMilk Full Cream 400g,Dairy,6,303,270,90,42.17,7.2,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-005,VitaMilk Sachet Pack (10x),Dairy,4,324,210,90,44.6,7.3,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,3,183,180,90,57.47,3.2,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-007,JollofMix Spice Sachet,Culinary,3,244,180,90,45.47,5.4,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-008,NutriOats Family Pack 500g,Cereals,6,298,270,90,44.07,6.8,HEALTHY,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-009,BabyGrow Infant Cereal 400g,Cereals,7,2500,300,90,44.23,56.5,OVERSTOCKED,0.0
+2026-12-28,North-West,Kano,Distributor,PRD-010,CrispBite Wafer Roll,Confectionery,4,208,210,90,44.4,4.7,REORDER NEEDED,681.0

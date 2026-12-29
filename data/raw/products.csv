@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_cost_ngn,unit_price_ngn,lead_time_days
+PRD-001,ChocoMalt 400g,Beverages,1800,2400,5
+PRD-002,ChocoMalt Refill 800g,Beverages,3300,4200,5
+PRD-003,GoldCrest Instant Coffee 100g,Beverages,2100,2900,7
+PRD-004,VitaMilk Full Cream 400g,Dairy,2500,3200,6
+PRD-005,VitaMilk Sachet Pack (10x),Dairy,1200,1600,4
+PRD-006,MamaChoice Seasoning Cubes (100x),Culinary,950,1350,3
+PRD-007,JollofMix Spice Sachet,Culinary,150,250,3
+PRD-008,NutriOats Family Pack 500g,Cereals,1600,2200,6
+PRD-009,BabyGrow Infant Cereal 400g,Cereals,2800,3600,7
+PRD-010,CrispBite Wafer Roll,Confectionery,300,500,4
