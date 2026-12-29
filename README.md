@@ -80,29 +80,29 @@ fmcg-sales-demand-inventory-platform/
 
 ## How to Run Locally
 
-1. **Clone the repository**
-   ```bash
-  git clone https://github.com
-  cd fmcg-sales-demand-inventory-platform
-  ```
+**1. Clone the repository**
+```bash
+git clone https://github.com
+cd fmcg-sales-demand-inventory-platform
+```
 
-2. **Set up virtual environment & install dependencies**
-   ```bash
-   python -m venv venv
-   venv\Scripts\activate
-   pip install -r requirements.txt
-   ```
+**2. Set up virtual environment & install dependencies**
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-3. **Run the ETL pipeline & build SQL views**
-   ```bash
-   python scripts/generate_raw_data.py
-   python scripts/etl_pipeline.py
-   python scripts/build_views.py
-   python scripts/export_views.py
-   ```
+**3. Run the ETL pipeline & build SQL views**
+```bash
+python scripts/generate_raw_data.py
+python scripts/etl_pipeline.py
+python scripts/build_views.py
+python scripts/export_views.py
+```
 
-4. **Launch the FastAPI server**
-   ```bash
-   uvicorn api.main:app --reload
-   ```
-   Open `http://127.0.0` in your browser to explore and test the interactive API endpoints.
+**4. Launch the FastAPI server**
+```bash
+uvicorn api.main:app --reload
+```
+Open `http://127.0.0` in your browser to explore and test the interactive API endpoints.
