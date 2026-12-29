@@ -22,24 +22,25 @@ Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions fa
 ![Inventory Monitor](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/inventory_dashboard.png)
 
 ### 3. Live REST API Documentation (FastAPI Swagger UI)
-![FastAPI Docs](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/fastapi_docs.png)
+![FastAPI Docs](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests/fastapi_docs 1.png)
 
 ---
 
 ## System Architecture & Tech Stack
 
+```text
 Raw CSV Logs ──▶ Python & Pandas ETL ──▶ SQLite Star Schema ──▶ SQL Business Views
-                                                                       │
-                                              ┌────────────────────────┴────────────────────────┐
-                                              ▼                                                 ▼
+                                                                        │
+                                               ┌──────────────────────────────┴───────────────────────────┐
+                                               ▼                                                  ▼
                                        FastAPI REST API                                 Power BI Dashboard
                                 (Automated Alerts & Downstream Apps)              (Executive & Supply Chain BI)
 * **Data Ingestion (`scripts/generate_raw_data.py`):** Simulates 90 days of multi-region FMCG transactions across 5 Nigerian commercial hubs (**Lagos, South-West, South-East, North-Central, North-West**) with realistic data quality anomalies.
-* **ETL Pipeline (`scripts/etl_pipeline.py`):** Cleans raw transaction logs using Python & Pandas (deduplication, null/negative value filtering, Naira revenue and gross profit computation) and loads a structured Star Schema into **SQLite** (`data/fmcg_platform.db`).
+* **ETL Pipeline (`scripts/etl_pipeline.py`):** Cleans raw transaction logs using **Python & Pandas** (deduplication, null/negative value filtering, Naira revenue and gross profit computation) and loads a structured Star Schema into **SQLite** (`data/fmcg_platform.db`).
 * **SQL Analytics Engine (`scripts/build_views.py`):** Encapsulates core supply chain logic into reusable SQL views:
-  * `vw_inventory_risk`: Calculates 30-day average daily velocity, **Days of Inventory Remaining (DOI), stockout risk flags (CRITICAL - STOCKOUT IMMINENT, REORDER NEEDED, OVERSTOCKED, HEALTHY), and dynamic reorder quantities.
-  * `vw_demand_momentum`: Compares 14-day sales run-rate against a 60-day baseline to detect demand surges (>= +25%) and drops (<= -20%).
-* **REST API Service (api/main.py): Built with FastAPI** to expose live endpoints (/api/v1/sales/summary`, `/api/v1/inventory/alerts`, `/api/v1/demand/anomalies`) with interactive Swagger documentation.
+  * `vw_inventory_risk`: Calculates 30-day average daily velocity, **Days of Inventory Remaining (DOI)**, stockout risk flags (`CRITICAL - STOCKOUT IMMINENT`, `REORDER NEEDED`, `OVERSTOCKED`, `HEALTHY`), and dynamic reorder quantities.
+  * `vw_demand_momentum`: Compares 14-day sales run-rate against a 60-day baseline to detect demand surges (`>= +25%`) and drops (`<= -20%`).
+* **REST API Service (`api/main.py`):** Built with **FastAPI** to expose live endpoints (`/api/v1/sales/summary`, `/api/v1/inventory/alerts`, `/api/v1/demand/anomalies`) with interactive Swagger documentation.
 * **Business Intelligence (`bi/`):** Two-page **Power BI** executive dashboard combining commercial performance tracking with a supply chain replenishment control tower.
 
 ---
