@@ -16,13 +16,13 @@ Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions fa
 ## Platform Previews
 
 ### 1. Commercial & Revenue Overview (Power BI)
-![Overview Dashboard](assets/overview_dashboard.png)
+![Overview Dashboard](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests%2FOverview_dashboard.png)
 
 ### 2. Inventory Risk & Demand Control Tower (Power BI)
-![Inventory Monitor](assets/inventory_monitor.png)
+![Inventory Monitor](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests%2Finventory_dashboard.png)
 
 ### 3. Live REST API Documentation (FastAPI Swagger UI)
-![FastAPI Docs](assets/fastapi_docs.png)
+![FastAPI Docs](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests%2Ffastapi_docs%201.png)
 
 ---
 
