@@ -24,6 +24,9 @@ Fast-Moving Consumer Goods (FMCG) companies operating across multiple regions fa
 ### 3. Live REST API Documentation (FastAPI Swagger UI)
 ![FastAPI Docs](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/assests%2Ffastapi_docs%201.png)
 
+### 4. Executive Business & Technical Insights Report(docs)
+![Executive Business & Technical Insights Report](https://github.com/simpli-cheekah/fmcg-sales-demand-inventory-platform/blob/main/Executive_Insights_Report.docx)
+
 ---
 
 ## System Architecture & Tech Stack
